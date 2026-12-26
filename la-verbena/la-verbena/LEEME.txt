@@ -1,0 +1,11 @@
+LA VERBENA
+1. Instala Node.js (versión LTS) desde https://nodejs.org
+2. Descomprime esta carpeta, abre una terminal dentro y escribe:  node server.js
+3. En el ordenador abre http://localhost:3000 y pulsa "Abrir pantalla principal".
+4. Los móviles, en la misma wifi, escanean el QR.
+5. Al entrar desde un móvil, personaliza el avatar y elige su nombre y color.
+   El avatar siempre tiene una expresión facial; puedes cambiarla, pero no quitarla.
+6. El avatar se anima automáticamente durante la partida; el creador no tiene selector de animación.
+   Para cargar las animaciones de la partida, el dispositivo necesita conexión a internet.
+Si el móvil no carga: permite Node.js en el cortafuegos (red privada).
+Si el QR muestra una IP equivocada, arranca con la variable IP=tu_ip.
